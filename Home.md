@@ -1,0 +1,1 @@
+[Ωmega Wiki](https://github.com/CodeNekOrg/OmegaBackend/wiki)
